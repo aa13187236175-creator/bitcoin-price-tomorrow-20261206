@@ -6,7 +6,7 @@ Writes the entry text to /output/entry.txt when run.
 
 import os
 
-LINE = "$44,150. Bitcoin bounces off the $40,832 washout low after a brutal week, and short-covering into the Sunday close lifts it back toward $45,000."
+LINE = "$44,150. Bitcoin bounces off the $40,832 washout low: a -28% week flushed the leverage, shorts cover into the Sunday close, and the first leg up stalls just under $45,000."
 
 
 def main():
